@@ -1,0 +1,1014 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+:root {
+  --cream: #fffaf7;
+  --blush: #f5e8e4;
+  --rose: #bd8580;
+  --dark: #302522;
+  --muted: #81716b;
+  --gold: #c4a477;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =========================
+   ANNOUNCEMENT BAR
+========================= */
+
+.announcement {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  animation: announcementPulse 3s infinite;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+  min-height: 90px;
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--cream);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: var(--dark);
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 9px;
+  letter-spacing: 4px;
+  text-align: center;
+  margin-top: 4px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: var(--dark);
+  font-size: 12px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--rose);
+}
+
+.nav-button,
+.hero-button {
+  display: inline-block;
+  background: var(--rose);
+  color: white;
+  padding: 16px 25px;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  transition: all 0.4s ease;
+}
+
+.nav-button:hover,
+.hero-button:hover {
+  background: var(--dark);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px #30252225;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  min-height: 650px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+  padding: 65px 7%;
+}
+
+.hero-content {
+  animation: slideInLeft 1s ease both;
+}
+
+.eyebrow {
+  color: var(--rose);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 23px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(50px, 6vw, 78px);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.hero h1 span {
+  color: var(--rose);
+  font-style: italic;
+}
+
+.hero-description {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+  max-width: 410px;
+  margin: 25px 0 35px;
+}
+
+.hero-note {
+  margin-top: 55px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--gold);
+}
+
+.hero-image {
+  overflow: hidden;
+  border-radius: 190px 190px 0 0;
+  animation: slideInRight 1.2s ease both;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 540px;
+  object-fit: cover;
+  display: block;
+  animation: gentleZoom 8s ease-in-out infinite alternate;
+}
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.intro {
+  text-align: center;
+  padding: 115px 20%;
+  background: var(--blush);
+}
+
+.intro > p:first-child {
+  color: var(--rose);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.intro h2,
+.section-heading h2,
+.booking h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.intro > p:last-child,
+.section-heading span,
+.booking > p:not(:first-child) {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* =========================
+   SERVICES SECTION
+========================= */
+
+.services {
+  padding: 110px 7%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-heading > p {
+  color: var(--rose);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 23px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background: var(--white);
+  border: 1px solid #eee2dc;
+  padding: 38px 25px;
+  min-height: 240px;
+  transition: all 0.4s ease;
+  animation: fadeUp 0.8s ease both;
+}
+
+.service-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px #30252212;
+  border-color: var(--rose);
+}
+
+.service-number {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  margin-bottom: 28px;
+}
+
+.service-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+/* SERVICE VIEW DESIGNS BUTTON */
+
+.service-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 18px;
+  background: transparent;
+  border: 1px solid var(--rose);
+  color: var(--rose);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  transition: all 0.4s ease;
+}
+
+.service-button:hover {
+  background: var(--rose);
+  color: white;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px #30252218;
+}
+
+
+
+
+
+
+/* =========================
+   NAIL GALLERY
+========================= */
+
+.gallery {
+  padding: 110px 7%;
+  background: #f9f1ed;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.035);
+}
+
+/* =========================
+   QUOTE SECTION
+========================= */
+
+.quote-section {
+  padding: 120px 20px;
+  text-align: center;
+  background: var(--dark);
+  color: white;
+}
+
+.quote-section p {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.quote-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 5vw, 55px);
+  font-weight: 300;
+  font-style: italic;
+  color:#f5e8e4;
+  margin-bottom: 25px;
+}
+
+.quote-section span {
+  color: #d8b7a8;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+/* =========================
+   BOOKING SECTION
+========================= */
+
+.booking {
+  text-align: center;
+  padding: 110px 20px;
+}
+
+.booking > p:first-child {
+  color: var(--rose);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.booking > p:not(:first-child) {
+  max-width: 480px;
+  margin: 0 auto 30px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+  background: #f1e5df;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.footer h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.footer p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.footer span,
+.footer small {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 15px;
+}
+
+/* =========================
+   MOTION DESIGN
+========================= */
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-45px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(45px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes gentleZoom {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.07);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes announcementPulse {
+  0%, 100% {
+    letter-spacing: 3px;
+  }
+
+  50% {
+    letter-spacing: 4px;
+  }
+}
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 900px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 18px 5%;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 45px 7%;
+    gap: 40px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero-image img {
+    height: 420px;
+  }
+
+  .intro {
+    padding: 85px 8%;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid img {
+    height: 350px;
+  }
+
+  .services,
+  .gallery {
+    padding: 80px 7%;
+  }
+
+  .quote-section {
+    padding: 90px 8%;
+  }
+}
+
+
+
+
+/* SERVICE PAGES */
+
+.service-page {
+  background: var(--cream);
+  min-height: 100vh;
+  color: var(--dark);
+}
+
+.service-page-header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e9ded8;
+}
+
+.back-home {
+  color: var(--rose);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+}
+
+.service-page-header p {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 3px;
+  font-size: 15px;
+}
+
+.service-page-hero {
+  text-align: center;
+  padding: 100px 20px 85px;
+  background: var(--blush);
+}
+
+.service-page-hero p,
+.service-page-booking p {
+  color: var(--rose);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.service-page-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(45px, 7vw, 75px);
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.service-page-hero span {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.design-gallery {
+  padding: 90px 8%;
+}
+
+.design-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.design-card {
+  text-align: center;
+  padding-bottom: 25px;
+}
+
+.design-placeholder {
+  height: 330px;
+  background: #f0e5df;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 22px;
+}
+
+.design-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.design-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.design-button {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 14px 22px;
+  background: var(--rose);
+  color: white;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: all 0.3s ease;
+}
+
+.design-button:hover {
+  background: var(--dark);
+  transform: translateY(-4px);
+}
+
+.service-page-booking {
+  text-align: center;
+  padding: 85px 20px;
+  background: var(--blush);
+}
+
+.service-page-booking h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 4vw, 45px);
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .design-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .design-placeholder {
+    height: 350px;
+  }
+
+  .service-page-header {
+    padding: 20px 5%;
+  }
+}
+
+/* CUSTOM DESIGN REQUEST FORM */
+
+.custom-design-section {
+  padding: 100px 8%;
+  background: var(--cream);
+}
+
+.custom-design-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 50px;
+}
+
+.custom-design-heading p {
+  color: var(--rose);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.custom-design-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 400;
+  margin-bottom: 18px;
+}
+
+.custom-design-heading span {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.custom-design-form {
+  max-width: 650px;
+  margin: auto;
+  padding: 45px;
+  background: white;
+  box-shadow: 0 15px 50px #3025220d;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: var(--dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #e8dcd5;
+  background: #fffaf7;
+  color: var(--dark);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--rose);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-group small {
+  display: block;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.photo-name {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--rose);
+}
+
+.custom-submit-button {
+  width: 100%;
+  padding: 17px;
+  border: none;
+  background: var(--rose);
+  color: white;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.custom-submit-button:hover {
+  background: var(--dark);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+  .custom-design-section {
+    padding: 70px 5%;
+  }
+
+  .custom-design-form {
+    padding: 25px 18px;
+  }
+}
+
+/* APPOINTMENT BOOKING */
+
+.appointment-section {
+  padding: 100px 8%;
+  background: var(--blush);
+}
+
+.appointment-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 50px;
+}
+
+.appointment-heading p {
+  color: var(--rose);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.appointment-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 400;
+  margin-bottom: 18px;
+}
+
+.appointment-heading span {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.appointment-form {
+  max-width: 650px;
+  margin: auto;
+  padding: 45px;
+  background: white;
+  box-shadow: 0 15px 50px #3025220d;
+}
+
+@media (max-width: 600px) {
+  .appointment-section {
+    padding: 70px 5%;
+  }
+
+  .appointment-form {
+    padding: 25px 18px;
+  }
+}
+
+
+.appointment-form .form-group label {
+  display: block;
+  text-align: left;
+}
+
+/* APPOINTMENT CTA SECTION */
+
+.appointment {
+  text-align: center;
+  padding: 110px 20px;
+  background: var(--blush);
+}
+
+.appointment > p:first-child {
+  color: var(--rose);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.appointment h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.3;
+  margin-bottom: 20px;
+  color: var(--dark);
+  text-align: center;
+}
+
+.appointment > p:not(:first-child) {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+  max-width: 480px;
+  margin: 0 auto 30px;
+}
+
+.appointment .hero-button {
+  display: inline-block;
+  background: var(--rose);
+  color: white;
+  padding: 16px 25px;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  transition: all 0.4s ease;
+}
+
+.appointment .hero-button:hover {
+  background: var(--dark);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px #30252225;
+}
+
+.custom-design-form .form-group label {
+  display: block;
+  text-align: left;
+}
+
+
+/* =========================
+   MOBILE HAMBURGER MENU
+========================= */
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 42px;
+  height: 42px;
+  padding: 8px;
+  border: 1px solid #e8dcd5;
+  background: transparent;
+  cursor: pointer;
+  z-index: 200;
+}
+
+.hamburger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: var(--dark);
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+
+  .navbar {
+    position: sticky;
+    top: 0;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    gap: 14px;
+  }
+
+  .hamburger {
+    display: flex;
+    order: 2;
+    margin-left: auto;
+  }
+
+  .nav-links {
+    display: none;
+    order: 3;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    padding: 10px 0;
+    background: var(--cream);
+  }
+
+  .nav-links.active {
+    display: flex;
+    animation: fadeUp 0.35s ease both;
+  }
+
+  .nav-links a {
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+    border-top: 1px solid #eee2dc;
+  }
+
+  .navbar .nav-button {
+    order: 4;
+    width: 100%;
+    text-align: center;
+  }
+}
